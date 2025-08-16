@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pharmancyintelli.FXMLDocumentController">
+        <children>
+            <AnchorPane fx:id="main_form" prefHeight="200.0" prefWidth="200.0">
+                <children>
+                    <AnchorPane prefHeight="404.0" prefWidth="200.0" styleClass="left-form">
+                        <children>
+                            <FontAwesomeIcon fill="WHITE" glyphName="STETHOSCOPE" layoutX="50.0" layoutY="160.0" size="10em" text="" wrappingWidth="105.33333333333326" />
+                            <Label layoutX="43.0" layoutY="202.0" text="Our Pharmacy" textFill="#fffdfd">
+                                <font>
+                                    <Font name="System Bold" size="17.0" />
+                                </font>
+                            </Label>
+                        </children>
+               <stylesheets>
+                  <URL value="@../../../loginDesgin.css" />
+                  <URL value="@../../../loginDesgin.css" />
+               </stylesheets>
+                    </AnchorPane>
+                    <AnchorPane layoutX="200.0" layoutY="1.0" prefHeight="404.0" prefWidth="400.0">
+                        <children>
+                            <FontAwesomeIcon glyphName="USER_MD" layoutX="182.0" layoutY="89.0" size="6em" />
+                            <Label layoutX="157.0" layoutY="99.0" text="WELCOME!">
+                                <font>
+                                    <Font name="System Bold" size="20.0" />
+                                </font>
+                            </Label>
+                            <TextField fx:id="username" layoutX="135.0" layoutY="160.0" onAction="#loginAdmin" prefHeight="30.0" prefWidth="149.0" promptText=" Username" styleClass="textfield">
+                     <stylesheets>
+                        <URL value="@../../../loginDesgin.css" />
+                        <URL value="@../../../loginDesgin.css" />
+                     </stylesheets></TextField>
+                            <Button fx:id="loginBtn" layoutX="152.0" layoutY="246.0" mnemonicParsing="false" onAction="#loginAdmin" prefHeight="30.0" prefWidth="95.0" styleClass="login-btn" text="Login">
+                     <stylesheets>
+                        <URL value="@../../../loginDesgin.css" />
+                        <URL value="@../../../loginDesgin.css" />
+                     </stylesheets></Button>
+                            <Button fx:id="close" layoutX="373.0" layoutY="2.0" mnemonicParsing="false" onAction="#close" styleClass="close" stylesheets="@../../../loginDesgin.css">
+                                <graphic>
+                                    <FontAwesomeIcon glyphName="CLOSE" />
+                                </graphic>
+                            </Button>
+                            <PasswordField fx:id="password" layoutX="135.0" layoutY="202.0" onAction="#loginAdmin" prefHeight="30.0" prefWidth="149.0" promptText="Password" styleClass="textfield">
+                     <stylesheets>
+                        <URL value="@../../../loginDesgin.css" />
+                        <URL value="@../../../loginDesgin.css" />
+                     </stylesheets></PasswordField>
+                        </children>
+                    </AnchorPane>
+                </children>
+            </AnchorPane>
+        </children>
+    </StackPane>
